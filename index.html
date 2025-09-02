@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Zahra — Gamer</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<header class="site-header">
+  <div class="brand">Zahra</div>
+  <nav id="nav" class="nav">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="actions">
+    <button id="settingsBtn" class="icon-btn" aria-label="Settings" title="Settings">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+        <path d="M12 15.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Zm8.94-3.5a7.94 7.94 0 0 0-.15-1.48l2.07-1.6-2-3.46-2.54.65a8.12 8.12 0 0 0-1.27-.73L16.54 2h-4.08l-.51 2.38c-.44.16-.86.37-1.27.61l-2.55-.7-2 3.46 2.05 1.59c-.07.49-.11.99-.11 1.49 0 .5.04 1 .11 1.49L4.12 14.7l2 3.46 2.55-.7c.41.24.83.45 1.27.61l.51 2.38h4.08l.51-2.38c.44-.16.86-.37 1.27-.61l2.55.7 2-3.46-2.05-1.59c.1-.49.15-.99.15-1.5Z" fill="currentColor"/>
+      </svg>
+    </button>
+    <button id="menuBtn" class="icon-btn" aria-label="Menu" title="Menu">
+      <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true">
+        <path d="M3 6h18v2H3V6Zm0 5h18v2H3v-2Zm0 5h18v2H3v-2Z" fill="currentColor"/>
+      </svg>
+    </button>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-left">
+      <p class="intro">Hello, <span>My name is</span></p>
+      <h1 class="name"><span class="first">Zahra</span> <span class="last">Kirania Yahya</span></h1>
+      <h2 class="role">Gamer / SMP Student</h2>
+      <p class="bio">
+        I am from Surabaya, Indonesia. I am in 9th grade of junior high school, I like playing volleyball and gaming.
+      </p>
+
+      <div class="stack">
+        <span class="tag">Gaming</span>
+        <span class="tag">Volleyball</span>
+        <span class="tag">School</span>
+      </div>
+
+      <a class="cta" href="#contact">Chat Me</a>
+    </div>
+
+    <div class="hero-right">
+      <div class="photo-wrap">
+        <img src="assets/profile.png" alt="Zahra portrait"/>
+      </div>
+
+      <div class="badge badge-left">
+        <div class="num">3+</div>
+        <div class="desc">
+          <div>years of</div>
+          <div class="accent">Experience</div>
+        </div>
+      </div>
+
+      <div class="badge badge-right">
+        <div class="num">47</div>
+        <div class="desc">
+          <div>Completed</div>
+          <div class="accent">Projects</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <h3>Tentang Saya</h3>
+    <p>Saya tinggal di Surabaya, kelas 9 SMP. Saya suka bermain voli, gaming, dan belajar hal-hal baru.</p>
+  </section>
+
+  <section id="skills" class="section">
+    <h3>Keahlian</h3>
+    <ul class="skills">
+      <li>Gaming</li>
+      <li>Volleyball</li>
+      <li>Belajar cepat</li>
+      <li>Kreatif</li>
+    </ul>
+  </section>
+
+  <section id="projects" class="section">
+    <h3>Aktivitas Favorit</h3>
+    <div class="cards">
+      <article class="card">
+        <h4>Game Online</h4>
+        <p>Suka main game bareng teman-teman.</p>
+      </article>
+      <article class="card">
+        <h4>Olahraga Voli</h4>
+        <p>Aktif latihan dan suka bermain voli di sekolah.</p>
+      </article>
+      <article class="card">
+        <h4>Belajar</h4>
+        <p>Suka mencoba hal-hal baru untuk menambah pengalaman.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="contact" class="section contact">
+    <h3>Kontak</h3>
+    <p>Kirim pesan lewat WhatsApp: <a href="https://wa.me/62881026925621" target="_blank" rel="noopener">wa.me/62881026925621</a></p>
+    <form class="contact-form" action="#" onsubmit="event.preventDefault(); alert('Pesan terkirim (dummy)!');">
+      <input type="text" placeholder="Nama" required>
+      <input type="email" placeholder="Email" required>
+      <textarea placeholder="Pesan" rows="4" required></textarea>
+      <button type="submit">Kirim</button>
+    </form>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <small>© <span id="year"></span> Zahra. All rights reserved.</small>
+</footer>
+
+<div id="settings" class="modal" hidden>
+  <div class="modal-card">
+    <h4>Pengaturan</h4>
+    <label class="row">
+      <span>Tema</span>
+      <select id="themeSelect">
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+      </select>
+    </label>
+    <button id="closeSettings" class="close">Tutup</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
